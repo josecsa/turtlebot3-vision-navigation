@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colour-nav"
+version = "0.1.0"
+description = "Colour-triggered motion behaviours for a TurtleBot3 with LiDAR safety, a ROS package and a 2D simulator."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "José Sá" }, { name = "Sara Pereira" }]
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.17", "opencv-python-headless>=4.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.5", "matplotlib>=3.5"]
+
+[project.scripts]
+colour-nav = "colour_nav.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py38"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "B023"]
