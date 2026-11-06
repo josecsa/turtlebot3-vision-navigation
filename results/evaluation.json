@@ -1,0 +1,428 @@
+{
+  "final": [
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05969373646536641,
+      "tiles_visited": 7,
+      "avoiding_pct": 10.233333333333333,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05703127283949189,
+      "tiles_visited": 8,
+      "avoiding_pct": 11.5,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.11847418701981355,
+      "tiles_visited": 9,
+      "avoiding_pct": 9.566666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.03856004477757463,
+      "tiles_visited": 9,
+      "avoiding_pct": 3.266666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07534189701591759,
+      "tiles_visited": 7,
+      "avoiding_pct": 21.233333333333334,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07066029690670933,
+      "tiles_visited": 7,
+      "avoiding_pct": 3.6999999999999997,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05431669517732701,
+      "tiles_visited": 7,
+      "avoiding_pct": 10.166666666666666,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07096295231999389,
+      "tiles_visited": 9,
+      "avoiding_pct": 10.766666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.06358913438641717,
+      "tiles_visited": 8,
+      "avoiding_pct": 9.566666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.031194440177933103,
+      "tiles_visited": 8,
+      "avoiding_pct": 8.133333333333333,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.061390377379886896,
+      "tiles_visited": 9,
+      "avoiding_pct": 5.333333333333334,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.11311570534276222,
+      "tiles_visited": 8,
+      "avoiding_pct": 9.8,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07059747863737903,
+      "tiles_visited": 7,
+      "avoiding_pct": 12.933333333333334,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.11351218816733172,
+      "tiles_visited": 6,
+      "avoiding_pct": 13.900000000000002,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07848238533588264,
+      "tiles_visited": 8,
+      "avoiding_pct": 7.666666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.10718869717569274,
+      "tiles_visited": 8,
+      "avoiding_pct": 4.6,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.08693667524092924,
+      "tiles_visited": 7,
+      "avoiding_pct": 11.766666666666667,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07231467804984398,
+      "tiles_visited": 8,
+      "avoiding_pct": 9.866666666666667,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.006239665175707454,
+      "tiles_visited": 7,
+      "avoiding_pct": 15.8,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.051448708628727136,
+      "tiles_visited": 7,
+      "avoiding_pct": 9.666666666666666,
+      "colours_seen": 6
+    }
+  ],
+  "no hysteresis": [
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05385578922660644,
+      "tiles_visited": 5,
+      "avoiding_pct": 16.5,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.04028011417294203,
+      "tiles_visited": 2,
+      "avoiding_pct": 48.43333333333334,
+      "colours_seen": 2
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.09283305404794068,
+      "tiles_visited": 3,
+      "avoiding_pct": 33.63333333333333,
+      "colours_seen": 3
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.04385275056127752,
+      "tiles_visited": 6,
+      "avoiding_pct": 23.833333333333336,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.10305908069380204,
+      "tiles_visited": 1,
+      "avoiding_pct": 49.46666666666666,
+      "colours_seen": 1
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05365302678477962,
+      "tiles_visited": 8,
+      "avoiding_pct": 3.4333333333333336,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.06674870895592483,
+      "tiles_visited": 6,
+      "avoiding_pct": 29.666666666666668,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.046946815468112024,
+      "tiles_visited": 8,
+      "avoiding_pct": 6.800000000000001,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05680241269388925,
+      "tiles_visited": 8,
+      "avoiding_pct": 19.066666666666666,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.06983385294422256,
+      "tiles_visited": 5,
+      "avoiding_pct": 36.766666666666666,
+      "colours_seen": 3
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.04509745662345138,
+      "tiles_visited": 7,
+      "avoiding_pct": 25.766666666666666,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.040865060090097216,
+      "tiles_visited": 6,
+      "avoiding_pct": 31.1,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05775523469281446,
+      "tiles_visited": 6,
+      "avoiding_pct": 32.9,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.051108744549517915,
+      "tiles_visited": 4,
+      "avoiding_pct": 32.06666666666666,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.04851093474924023,
+      "tiles_visited": 8,
+      "avoiding_pct": 15.6,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.02345593607166324,
+      "tiles_visited": 8,
+      "avoiding_pct": 6.433333333333334,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05716015603271768,
+      "tiles_visited": 8,
+      "avoiding_pct": 30.7,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07354558875211009,
+      "tiles_visited": 5,
+      "avoiding_pct": 37.733333333333334,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.08964217821187875,
+      "tiles_visited": 8,
+      "avoiding_pct": 13.4,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.04677161144180281,
+      "tiles_visited": 6,
+      "avoiding_pct": 30.933333333333334,
+      "colours_seen": 5
+    }
+  ],
+  "no resync after avoiding": [
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.05969373646536641,
+      "tiles_visited": 5,
+      "avoiding_pct": 36.13333333333333,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.14813620690946888,
+      "tiles_visited": 2,
+      "avoiding_pct": 48.43333333333334,
+      "colours_seen": 2
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.2046043340112404,
+      "tiles_visited": 3,
+      "avoiding_pct": 33.800000000000004,
+      "colours_seen": 3
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.03856004477757463,
+      "tiles_visited": 6,
+      "avoiding_pct": 24.133333333333333,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.19036694598435772,
+      "tiles_visited": 1,
+      "avoiding_pct": 49.46666666666666,
+      "colours_seen": 1
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.16973353024030818,
+      "tiles_visited": 5,
+      "avoiding_pct": 29.56666666666667,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.1616400885434916,
+      "tiles_visited": 3,
+      "avoiding_pct": 31.166666666666664,
+      "colours_seen": 2
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.13572275616693003,
+      "tiles_visited": 4,
+      "avoiding_pct": 32.666666666666664,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.06358913438641717,
+      "tiles_visited": 8,
+      "avoiding_pct": 31.166666666666664,
+      "colours_seen": 6
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.08859025797455561,
+      "tiles_visited": 5,
+      "avoiding_pct": 36.733333333333334,
+      "colours_seen": 3
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.2277897916785127,
+      "tiles_visited": 1,
+      "avoiding_pct": 38.36666666666667,
+      "colours_seen": 1
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.1717445029903641,
+      "tiles_visited": 2,
+      "avoiding_pct": 36.53333333333333,
+      "colours_seen": 2
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.1802334092181727,
+      "tiles_visited": 4,
+      "avoiding_pct": 30.233333333333334,
+      "colours_seen": 2
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.15246923375142057,
+      "tiles_visited": 6,
+      "avoiding_pct": 21.033333333333335,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.23069270438297335,
+      "tiles_visited": 5,
+      "avoiding_pct": 28.199999999999996,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.10718869717569274,
+      "tiles_visited": 4,
+      "avoiding_pct": 33.766666666666666,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.19011180849834125,
+      "tiles_visited": 4,
+      "avoiding_pct": 30.666666666666664,
+      "colours_seen": 4
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.07988202455087795,
+      "tiles_visited": 5,
+      "avoiding_pct": 37.5,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.006239665175707454,
+      "tiles_visited": 7,
+      "avoiding_pct": 35.5,
+      "colours_seen": 5
+    },
+    {
+      "collisions": 0,
+      "min_clearance_m": 0.24047310559374563,
+      "tiles_visited": 3,
+      "avoiding_pct": 34.36666666666667,
+      "colours_seen": 3
+    }
+  ]
+}
