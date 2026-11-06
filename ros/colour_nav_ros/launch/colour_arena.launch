@@ -1,0 +1,20 @@
+<launch>
+  <!-- TurtleBot3 Waffle (it has the camera) in the 6 x 6 m colour arena -->
+  <arg name="model" default="waffle"/>
+  <arg name="x" default="0.5"/>
+  <arg name="y" default="0.5"/>
+  <arg name="gui" default="true"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(find colour_nav_ros)/worlds/colour_arena.world"/>
+    <arg name="gui" value="$(arg gui)"/>
+  </include>
+
+  <param name="robot_description"
+         command="$(find xacro)/xacro $(find turtlebot3_description)/urdf/turtlebot3_$(arg model).urdf.xacro"/>
+  <node pkg="gazebo_ros" type="spawn_model" name="spawn_turtlebot3"
+        args="-urdf -model turtlebot3 -x $(arg x) -y $(arg y) -z 0.01 -param robot_description"/>
+
+  <node pkg="colour_nav_ros" type="camera_node.py" name="colour_nav_camera" output="screen"/>
+  <node pkg="colour_nav_ros" type="controller_node.py" name="colour_nav_controller" output="screen"/>
+</launch>
