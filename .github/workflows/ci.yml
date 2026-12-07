@@ -8,12 +8,21 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    # 3.8 is the ROS Noetic interpreter. GitHub's runners (Ubuntu 26.04) no longer have it, so that job runs in
+    # the official python:3.8 container; 3.12 uses setup-python as usual.
+    container: ${{ matrix.container }}
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.8", "3.12"]  # 3.8 is the ROS Noetic interpreter
+        include:
+          - python-version: "3.8"
+            container: python:3.8-slim
+          - python-version: "3.12"
+            container: ""
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        if: matrix.container == ''
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
